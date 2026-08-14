@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make an Enquiry | Kamado Car Wash</title>
+  <meta name="description" content="Send Kamado Car Wash an enquiry about wash packages, memberships, fleet accounts or franchise opportunities.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="index.html" class="logo">Kamado<span class="drop">Car</span></a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        Menu ☰
+      </button>
+
+      <nav class="main-nav" id="primary-navigation" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="enquiry.html" aria-current="page">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PAGE INTRO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Enquiries</p>
+        <h1>Ask us<br>anything.</h1>
+        <p class="lead">
+          Whether it's a question about a package, a fleet account, or
+          bringing a SplashLine site to your area, tell us below and our
+          team will reply within one business day.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ ENQUIRY FORM ============
+         Note: this form has no server-side handler yet, since this
+         part of the project is HTML structure only. The fields, labels
+         and required attributes are in place for Part 2's functionality. -->
+    <section class="section">
+      <div class="wrap">
+        <form class="card-form" action="#" method="post">
+
+          <div class="form-row">
+            <label for="full-name">Full name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="e.g. Naledi Khumalo" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="071 234 5678">
+          </div>
+
+          <div class="form-row">
+            <label for="branch">Preferred branch</label>
+            <select id="branch" name="branch">
+              <option value="sandton">Sandton</option>
+              <option value="randburg">Randburg</option>
+              <option value="no-preference">No preference</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="topic">Enquiry type</label>
+            <select id="topic" name="topic">
+              <option value="general">General enquiry</option>
+              <option value="membership">Membership / pricing</option>
+              <option value="fleet">Fleet account</option>
+              <option value="franchise">Franchise opportunity</option>
+              <option value="feedback">Feedback about a visit</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+
+          <div class="form-row checkbox-row">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Keep me posted on offers and new locations</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send enquiry</button>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ ALTERNATIVE CONTACT ============ -->
+    <section class="section section-alt">
+      <div class="wrap">
+        <p class="eyebrow">Prefer to call?</p>
+        <h2>Reach us directly</h2>
+        <p class="lead">
+          Call 011 555 0142 during opening hours (07:00&ndash;17:00, seven
+          days a week), or see full branch details and a map on our
+          <a href="contact.html" style="color: var(--color-primary); text-decoration: underline;">Contact page</a>.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>Kamado Car Wash</h3>
+        <p>Johannesburg's automated drive-through wash. Two lanes, five stages, one very clean car.</p>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="enquiry.html">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>Sandton &amp; Randburg</li>
+          <li>Open daily, 07:00&ndash;17:00</li>
+          <li>011 555 0142</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      &copy; 2026 Kamado Car Wash.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
